@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order History - BazaarBuddy</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <main class="container" style="padding: 40px 0;">
+    <h1 class="section-title">Order History</h1>
+
+    <!-- Spending History Chart -->
+    <section id="spending-history" aria-label="Spending History">
+      <h2 style="text-align:center;margin-bottom:1rem;">Spending History</h2>
+      <figure style="margin:0; display:block; text-align:center;">
+        <canvas
+          id="historyChart"
+          width="900"
+          height="340"
+          aria-label="Bar chart of order totals by date"
+          role="img">
+        </canvas>
+        <figcaption style="font-size:0.9rem; color:#666; margin-top:0.5rem;">
+          Visualizes your total spend per order date.
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Optional orders list/table -->
+    <div id="orders-list" style="margin-top:2rem;">
+      <!-- You can render a detailed orders table here if needed -->
+    </div>
+  </main>
+
+  <!-- Bottom Navigation Bar -->
+  <nav class="bottom-nav">
+    <div class="bottom-nav-container">
+      <a href="index.html" class="bottom-nav-item">
+        <i class="fas fa-home"></i>
+        <span>Home</span>
+      </a>
+      <a href="products.html" class="bottom-nav-item">
+        <i class="fas fa-cube"></i>
+        <span>Products</span>
+      </a>
+      <!-- Cart icon is a drag-and-drop target -->
+      <a href="cart.html" id="cart-nav-drop" class="bottom-nav-item cart-nav-item drop-zone">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge">0</span>
+        <span>Cart</span>
+      </a>
+      <a href="history.html" class="bottom-nav-item active">
+        <i class="fas fa-file-alt"></i>
+        <span>Orders</span>
+      </a>
+      <a href="profile.html" class="bottom-nav-item">
+        <i class="fas fa-user"></i>
+        <span>Profile</span>
+      </a>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
