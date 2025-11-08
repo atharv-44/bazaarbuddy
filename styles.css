@@ -1450,6 +1450,7 @@ body {
     display: flex;
     justify-content: center;
     padding: 1rem 0;
+<<<<<<< HEAD
 }
 
 /* Drag and Drop Styles */
@@ -1520,3 +1521,6 @@ body {
 }
 
   
+=======
+}
+>>>>>>> b4c774f3a4170e091eac4216d0a7916ca7ccb088
