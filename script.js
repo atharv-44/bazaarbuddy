@@ -171,18 +171,18 @@ document.head.appendChild(style);
 /* ---------------- Products Page ---------------- */
 function initializeProductsPage() {
   const products = [
-    { id: 1,  name: "Apples",         category: "fresh-produce", categoryName: "Fresh Produce",  price: 120, stock: "In stock", stockStatus: "in",  image: "./images/Apples.avif" },
-    { id: 2,  name: "Tomatoes",       category: "fresh-produce", categoryName: "Fresh Produce",  price: 80,  stock: "In stock", stockStatus: "in",  image: "./images/Tomatoes.avif" },
-    { id: 3,  name: "Milk",           category: "dairy-eggs",    categoryName: "Dairy & Eggs",   price: 60,  stock: "Low stock",stockStatus: "low", image: "./images/Milk.jpg" },
-    { id: 4,  name: "Butter",         category: "dairy-eggs",    categoryName: "Dairy & Eggs",   price: 45,  stock: "In stock", stockStatus: "in",  image: "./images/Butter.jpeg" },
-    { id: 5,  name: "Eggs",           category: "dairy-eggs",    categoryName: "Dairy & Eggs",   price: 90,  stock: "In stock", stockStatus: "in",  image: "./images/Eggs.jpeg" },
-    { id: 6,  name: "Whole Wheat Bread", category: "bakery-snacks", categoryName: "Bakery & Snacks", price: 35, stock: "In stock", stockStatus: "in", image: "./images/Whole wheat bread.jpeg" },
-    { id: 7,  name: "Biscuits",       category: "bakery-snacks", categoryName: "Bakery & Snacks",price: 25,  stock: "In stock", stockStatus: "in",  image: "./images/Biscuits.jpeg" },
-    { id: 8,  name: "Tea",            category: "beverages",     categoryName: "Beverages",      price: 150, stock: "In stock", stockStatus: "in",  image: "./images/Tea.jpeg" },
-    { id: 9,  name: "Orange Juice",   category: "beverages",     categoryName: "Beverages",      price: 80,  stock: "Low stock",stockStatus: "low", image: "./images/Orange juice.jpg" },
-    { id: 10, name: "Basmati Rice",   category: "grains-staples",categoryName: "Grains & Staples", price: 180, stock: "In stock", stockStatus: "in", image: "./images/Basmati rice.jpeg" },
-    { id: 11, name: "Cooking Oil",    category: "oils-spices",   categoryName: "Oils & Spices",  price: 120, stock: "In stock", stockStatus: "in",  image: "./images/Cooking oil.jpg" },
-    { id: 12, name: "Turmeric Powder",category: "oils-spices",   categoryName: "Oils & Spices",  price: 95,  stock: "In stock", stockStatus: "in",  image: "./images/Turmeric.jpeg" }
+  { id: 1,  name: "Apples",         category: "fresh-produce", categoryName: "Fresh Produce",  price: 120, stock: "In stock", stockStatus: "in",  image: "./media/Apples.avif" },
+  { id: 2,  name: "Tomatoes",       category: "fresh-produce", categoryName: "Fresh Produce",  price: 80,  stock: "In stock", stockStatus: "in",  image: "./media/Tomatoes.avif" },
+  { id: 3,  name: "Milk",           category: "dairy-eggs",    categoryName: "Dairy & Eggs",   price: 60,  stock: "Low stock",stockStatus: "low", image: "./media/Milk.jpg" },
+  { id: 4,  name: "Butter",         category: "dairy-eggs",    categoryName: "Dairy & Eggs",   price: 45,  stock: "In stock", stockStatus: "in",  image: "./media/Butter.jpeg" },
+  { id: 5,  name: "Eggs",           category: "dairy-eggs",    categoryName: "Dairy & Eggs",   price: 90,  stock: "In stock", stockStatus: "in",  image: "./media/Eggs.jpeg" },
+  { id: 6,  name: "Whole Wheat Bread", category: "bakery-snacks", categoryName: "Bakery & Snacks", price: 35, stock: "In stock", stockStatus: "in", image: "./media/Whole wheat bread.jpeg" },
+  { id: 7,  name: "Biscuits",       category: "bakery-snacks", categoryName: "Bakery & Snacks",price: 25,  stock: "In stock", stockStatus: "in",  image: "./media/Biscuits.jpeg" },
+  { id: 8,  name: "Tea",            category: "beverages",     categoryName: "Beverages",      price: 150, stock: "In stock", stockStatus: "in",  image: "./media/Tea.jpeg" },
+  { id: 9,  name: "Orange Juice",   category: "beverages",     categoryName: "Beverages",      price: 80,  stock: "Low stock",stockStatus: "low", image: "./media/Orange juice.jpg" },
+  { id: 10, name: "Basmati Rice",   category: "grains-staples",categoryName: "Grains & Staples", price: 180, stock: "In stock", stockStatus: "in", image: "./media/Basmati rice.jpeg" },
+  { id: 11, name: "Cooking Oil",    category: "oils-spices",   categoryName: "Oils & Spices",  price: 120, stock: "In stock", stockStatus: "in",  image: "./media/Cooking oil.jpg" },
+  { id: 12, name: "Turmeric Powder",category: "oils-spices",   categoryName: "Oils & Spices",  price: 95,  stock: "In stock", stockStatus: "in",  image: "./media/Turmeric.jpeg" }
   ];
 
   let filteredProducts = [...products];
